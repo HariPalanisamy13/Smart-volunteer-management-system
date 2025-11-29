@@ -1,0 +1,15 @@
+1. Mongodb
+	mongosh
+
+#open new powershell/terminal without closing previous one;
+
+2. BackEnd
+	cd C:\Users\Hari\Documents\project\Volunteer\backend
+	npx nodemon app.js
+ 
+#open new powershell/terminal without closing previous one;
+
+3. FrontEnd
+	cd C:\Users\Hari\Documents\project\Volunteer\frontend
+	npm run dev
+4. cltr + click = http://localhost:5173/ ;
